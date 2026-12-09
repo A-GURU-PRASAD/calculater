@@ -1,9 +1,14 @@
-principal = float(input("Enter the principal amount: "))
-rate = float(input("Enter the annual interest rate (%): "))
-time = float(input("Enter the time period (in years): "))
+# Simple Interest Calculator
 
-simple_interest = (principal * rate * time) / 100
-total_amount = principal + simple_interest
+A Python program to calculate simple interest and total amount.
 
-print(f"Simple Interest: {simple_interest:.2f}")
-print(f"Total Amount: {total_amount:.2f}")
+## Formula
+Simple Interest = (Principal × Rate × Time) / 100
+
+## Features
+- User input
+- Interest calculation
+- Total amount calculation
+
+## Author
+A Guru Prasad
